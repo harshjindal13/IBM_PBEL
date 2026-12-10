@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Harsh Jindal HTML5</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+
+	<body>
+		<header>
+			<h1>HTML5 Tags Example</h1>
+			<p>This page shows some commonly used HTML5 tags.</p>
+
+			<nav>
+				<a href="#about">About</a>
+				<a href="#lists">Lists</a>
+				<a href="#media">Media</a>
+				<a href="#other">Other Tags</a>
+			</nav>
+		</header>
+
+		<main>
+			<section id="about">
+				<h2>About HTML5</h2>
+
+				<article>
+					<h3>Introduction</h3>
+					<p>HTML is used to create the structure of a webpage.</p>
+					<p>
+						We can use the <span class="highlight">span tag</span> to style a
+						small part of a sentence.
+					</p>
+
+					<div>This text is placed inside a div tag.</div>
+				</article>
+
+				<aside>
+					<h3>Note</h3>
+					<p>The aside tag is used to show additional information.</p>
+				</aside>
+			</section>
+
+			<section id="lists">
+				<h2>HTML Lists</h2>
+
+				<h3>Unordered List</h3>
+				<ul>
+					<li>HTML</li>
+					<li>CSS</li>
+					<li>JavaScript</li>
+				</ul>
+
+				<h3>Ordered List</h3>
+				<ol>
+					<li>Open a text editor</li>
+					<li>Write HTML code</li>
+					<li>Save the file</li>
+					<li>Open it in a browser</li>
+				</ol>
+			</section>
+
+			<section id="media">
+				<h2>Images, Audio and Video</h2>
+
+				<h3>Image Tag</h3>
+				<img
+					src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80"
+					alt="A scenic landscape with mountains and a lake"
+					width="400"
+				/>
+
+				<h3>Audio Tag</h3>
+				<audio controls>
+					<source
+						src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3"
+						type="audio/mpeg"
+					/>
+					Your browser does not support audio.
+				</audio>
+
+				<h3>Video Tag</h3>
+				<video width="400" controls>
+					<source
+						src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+						type="video/mp4"
+					/>
+					Your browser does not support video.
+				</video>
+
+				<h3>Embed Tag</h3>
+				<embed
+					src="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+					type="application/pdf"
+					height="300"
+				/>
+			</section>
+
+			<section id="other">
+				<h2>Other HTML5 Tags</h2>
+
+				<h3>Search and Datalist</h3>
+				<search>
+					<label for="course">Choose a subject:</label>
+					<input
+						type="text"
+						id="course"
+						list="subjects"
+						placeholder="Enter a subject"
+					/>
+
+					<datalist id="subjects">
+						<option value="HTML"></option>
+						<option value="CSS"></option>
+						<option value="JavaScript"></option>
+					</datalist>
+				</search>
+
+				<h3>Details Tag</h3>
+				<details>
+					<summary>What is HTML?</summary>
+					<p>
+						HTML stands for HyperText Markup Language. It is used to create
+						webpages.
+					</p>
+				</details>
+
+				<h3>Progress Tag</h3>
+				<p>Course completion:</p>
+				<progress value="60" max="100">60%</progress>
+
+				<h3>Output Tag</h3>
+				<label for="number">Select a number:</label>
+				<input type="range" id="number" min="0" max="100" value="50" />
+				<output id="result">50</output>
+
+				<h3>Canvas Tag</h3>
+				<canvas id="myCanvas" width="400" height="150">
+					Your browser does not support canvas.
+				</canvas>
+			</section>
+		</main>
+
+		<footer>
+			<p>Created for learning HTML5 tags.</p>
+		</footer>
+
+		<script src="index.js"></script>
+	</body>
+</html>
